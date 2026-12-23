@@ -1,6 +1,6 @@
 ### intramov
 
-Tinkering with ESP32, infrared signals, and small browser tools.
+Creating cheats, web development, and hardware hacking.
 
 #### Projects
 - **[PulseIR](https://github.com/intramov/pulseir)** — browser-based `.ir` signal viewer, auto-cleaner, and converter (Pronto Hex, ESPHome YAML, Arduino C++, BroadLink). [Live app →](https://intramov.github.io/pulseir/)
